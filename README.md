@@ -6,18 +6,22 @@ This repository contains a shell script to quickly bootstrap a development envir
 
 1. **Copy the script to your VM:**
    You can either clone this repo or just copy the `setup.sh` content.
-   
+
    If you have `curl` on the VM:
+
    ```bash
-   curl -O https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/setup.sh
+   # curl -O https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/setup.sh
+   curl -O https://raw.githubusercontent.com/iamyugachang/workspace-bootstrap-sandbox/main/setup.sh
    chmod +x setup.sh
    ```
 
 2. **Run the script:**
+
    ```bash
    ./setup.sh
    ```
-   *Note: The script uses `sudo` for package installations.*
+
+   _Note: The script uses `sudo` for package installations._
 
 3. **Post-Installation:**
    Follow the instructions printed at the end of the script to:
@@ -44,7 +48,7 @@ apt-get update && apt-get install -y sudo
 
 Since your sandbox is browser-based, you can run a full VS Code instance directly in a new browser tab:
 
-1.  **On the VM (after setup):** 
+1.  **On the VM (after setup):**
     ```bash
     code serve-web --port 8080 --accept-server-license-terms
     ```
@@ -53,10 +57,10 @@ Since your sandbox is browser-based, you can run a full VS Code instance directl
     - **Note:** If the sandbox blocks local ports, you can still use `code tunnel` to get a public `vscode.dev` URL that works anywhere.
 
 ## Included Tools
+
 - **Version Control**: Git, GitHub CLI (`gh`)
 - **Languages**: Node.js (via NVM), Python 3, Java (OpenJDK)
 - **AI Assistants**: Gemini CLI, Claude Code
 - **DevOps**: Docker
 - **Remote Dev**: VS Code CLI (Tunnels)
 - **Utilities**: curl, wget, jq, unzip, file
-
